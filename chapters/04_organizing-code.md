@@ -729,10 +729,12 @@ len(hosps)
 ```
 
 You can use the `pl.concat` function to concatenate, or stack, a list of data
-frames:
+frames. The function's `how` parameter controls how the data frames are
+concatenated. Set `how = "diagonal"` to align columns by name rather than
+position (and allow for different columns in each data frame):
 
 ```{code-cell}
-hosps = pl.concat(hosps)
+hosps = pl.concat(hosps, how = "diagonal")
 hosps.head()
 ```
 

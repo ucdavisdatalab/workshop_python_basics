@@ -768,30 +768,6 @@ event = terns["event"].cast(pl.Categorical)
 event
 ```
 
-Polars organizes attributes and methods for categorical data under the `.cat`
-attribute of series. These raise errors if the element type of the series is
-not `Categorical` (or `Enum`). You can get the categories of a categorical
-series with the `.cat.get_categories` method:
-
-```{code-cell}
-event.cat.get_categories()
-```
-
-A categorical series remembers all possible categories even if you take a
-subset where some of the categories aren't present:
-
-```{code-cell}
-event[:3]
-```
-
-```{code-cell}
-event[:3].cat.get_categories()
-```
-
-This is one way the `Categorical` type is different from the `String` type, and
-ensures that when you, for example, plot a categorical series, missing
-categories are represented.
-
 :::{note}
 The `Categorical` and `Enum` types both represent categorical data. The
 `Categorical` type is more flexible, allowing you to add categories as needed.
@@ -800,6 +776,7 @@ possible categories up front. In practice, the `Categorical` type is more
 convenient for interactive work.
 :::
 
+(sec-broadcasting)=
 ### Broadcasting
 
 If you use an arithmetic operator on a series, Polars **broadcasts** the

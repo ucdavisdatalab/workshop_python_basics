@@ -1,4 +1,4 @@
-[project]
+[workspace]
 authors = [
   "Nick Ulle <naulle@ucdavis.edu>",
   "Tyler Shoemaker",
@@ -20,20 +20,21 @@ clean = { cmd = "rm -rf _build/", description = "Remove the build directory." }
 rebuild = { depends-on = ["clean", "build"], description = "Remove the build directory and build the reader." }
 
 [dependencies]
-python = ">=3.12.7,<4"
+python = ">=3.15.3,<3.16"
 jupyter-book = ">=1.0.3,<2"
-matplotlib = ">=3.9.2,<4"
-pandas = ">=2.2.3,<3"
-plotnine = ">=0.13.6,<0.14"
-requests-cache = ">=1.2.1,<2"
-requests = ">=2.32.3,<3"
-numpy = ">=2.1.2,<3"
+matplotlib = ">=3.11.2,<4"
+pandas = ">=3.1.2,<4"
+plotnine = ">=0.15.9,<0.16"
+requests-cache = ">=1.4.0,<2"
+requests = ">=2.34.2,<3"
+numpy = ">=2.5.5,<3"
 ghp-import = ">=2.1.0,<3"
-polars = ">=1.22.0,<2"
-fastexcel = ">=0.13.0,<0.14"
-altair = ">=5.5.0,<6"
+polars = ">=2.2.0,<3"
+fastexcel = ">=0.22.0,<0.23"
+altair = ">=6.4.0,<7"
 seaborn = ">=0.13.2,<0.14"
+pyarrow = ">=26.0.1,<27"
 
 [feature.dev.dependencies]
-jupyter = "*"
-ipdb = "*"
+jupyter = ">=1.1.1,<2"
+ipdb = ">=0.13.13,<0.14"

@@ -1,16 +1,40 @@
-# General
+# Project-specific
+_build/*
+assessment/*
+img/raw/*
+sandboxes/*
+
+# DataLab project directory structure
+data/*
+outputs/*
+
+
+# Data science software files --------------------
+
+# Pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.python-version
+.ipynb_checkpoints
+*.ipynb
+
+# R
+*.rds
+.RData
+.Rhistory
+
+# Jupyter Book files
+
+
+# Operating system files --------------------
+
 .DS_Store
 .AppleDouble
 .LSOverride
-
-# R
-#.RData
-.Rhistory
-
-# Python
-.python-version
-.ipynb_checkpoints
-env
 
 # Thumbnails
 ._*
@@ -30,12 +54,3 @@ env
 Network Trash Folder
 Temporary Items
 .apdisk
-
-# JupyterBook stuff
-_build/*
-
-# Reader cruft
-*.sqlite
-# pixi environments
-.pixi
-*.egg-info
