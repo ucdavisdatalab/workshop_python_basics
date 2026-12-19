@@ -800,6 +800,7 @@ possible categories up front. In practice, the `Categorical` type is more
 convenient for interactive work.
 :::
 
+(sec-broadcasting)=
 ### Broadcasting
 
 If you use an arithmetic operator on a series, Polars **broadcasts** the
