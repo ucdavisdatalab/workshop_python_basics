@@ -31,6 +31,7 @@ project:
     - title: "Appendices"
       children:
         - file: chapters/appendices/web-scraping.md
+        - file: chapters/appendices/file-systems.md
         - file: chapters/appendices/assessment.md
         - file: chapters/appendices/references.md
         - file: chapters/appendices/acknowledgements.md
