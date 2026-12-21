@@ -15,18 +15,29 @@ project:
   github: ucdavisdatalab/workshop_python_basics
   toc:
     - file: chapters/index.md
-    - title: "Python Basics"
+    - title: "Getting Started"
       children:
-        - file: chapters/01_python-basics.md
-        - file: chapters/02_data-structures.md
-        - file: chapters/03_exploring-data.md
-        - file: chapters/04_organizing-code.md
+        - file: chapters/getting-started/getting-started.md
+        - file: chapters/getting-started/working-with-files.md
+    - title: "Exploring Data"
+      children:
+        - file: chapters/exploring-data/indexing.md
+        - file: chapters/exploring-data/visualization.md
+        - file: chapters/exploring-data/aggregation-grouping.md
+    - title: "Data Types & Structures"
+      children:
+        - file: chapters/data-types-structures/data-types-structures.md
+    - title: "Organizing Code"
+      children:
+        - file: chapters/organizing-code/writing-functions.md
+        - file: chapters/organizing-code/control-flow.md
     - title: "Appendices"
       children:
-        - file: chapters/web-scraping.md
-        - file: chapters/assessment.md
-        - file: chapters/references.md
-        - file: chapters/acknowledgements.md
+        - file: chapters/appendices/web-scraping.md
+        - file: chapters/appendices/file-systems.md
+        - file: chapters/appendices/assessment.md
+        - file: chapters/appendices/references.md
+        - file: chapters/appendices/acknowledgements.md
   numbering:
     title:
       enabled: true
