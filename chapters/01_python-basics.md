@@ -620,13 +620,11 @@ line:
 Python will ignore comments when you run your code.
 
 
-<!--
-:::{tip}
-For formal documentation, Python uses [docstrings][].
-
-[docstrings]: https://peps.python.org/pep-0257/
-:::
--->
+% :::{tip}
+% For formal documentation, Python uses [docstrings][].
+% 
+% [docstrings]: https://peps.python.org/pep-0257/
+% :::
 
 
 (getting-help)=
@@ -1484,15 +1482,13 @@ column:
 terns["total_nests"].min()
 ```
 
-<!--
-Functions from other packages will usually work with Polars, but might be less
-efficient. Here's how to find smallest value in the column with the `np.min`
-function from NumPy:
-
-```{code-cell}
-np.min(terns["total_nests"])
-```
--->
+% Functions from other packages will usually work with Polars, but might be less
+% efficient. Here's how to find smallest value in the column with the `np.min`
+% function from NumPy:
+% 
+% ```{code-cell}
+% np.min(terns["total_nests"])
+% ```
 
 For columns of categories, statistics like means and minimums aren't defined.
 Instead, it's often informative to count the number of observations of each

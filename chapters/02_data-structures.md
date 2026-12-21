@@ -123,7 +123,7 @@ programming textbooks.
 You can use the `isinstance` function to test whether a value is of a
 particular class. For example, to test whether `5` is a string:
 
-<!-- FIXME: when JupyterBook supports nested code cells -->
+% FIXME: when JupyterBook supports nested code cells
 
 ```python
 isinstance(5, str)
@@ -483,7 +483,7 @@ the number of rows in `terns`.
 :::{note}
 You can also check the length of a series with the `.shape` attribute:
 
-<!-- FIXME: when JupyterBook supports nested code cells -->
+% FIXME: when JupyterBook supports nested code cells
 
 ```python
 terns["year"].shape
@@ -625,7 +625,7 @@ given type, the value **overflows**, leading to an inaccurate result. The exact
 effect of overflow depends on the type, software, and hardware, but one common
 outcome is that the value "wraps around" to the other side of the type's range:
 
-<!-- FIXME: when JupyterBook supports nested code cells -->
+% FIXME: when JupyterBook supports nested code cells
 
 ```python
 pl.Series([127], dtype = pl.Int8) + 1
@@ -1046,16 +1046,14 @@ x.is_null()
 Polars also provides an `.is_not_null` method and a `.fill_null` method to fill
 missing values with a different value.
 
-<!--
-:::{tip}
-When reading data from a CSV file, Pandas will automatically detect missing
-values. By default, it will convert any empty cell, or string such as 'na',
-'nan', 'null', 'N/A', and other variants to NaN.  A full list can be found in
-the [Pandas documentation][readcsv].
-
-[readcsv]: https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html
-:::
--->
+% :::{tip}
+% When reading data from a CSV file, Pandas will automatically detect missing
+% values. By default, it will convert any empty cell, or string such as 'na',
+% 'nan', 'null', 'N/A', and other variants to NaN.  A full list can be found in
+% the [Pandas documentation][readcsv].
+% 
+% [readcsv]: https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html
+% :::
 
 ### Infinity
 
