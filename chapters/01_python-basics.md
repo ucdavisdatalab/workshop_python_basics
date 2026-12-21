@@ -10,15 +10,15 @@ kernelspec:
   name: python3
 ---
 
+(getting-started)=
+# Getting Started
+
 ```{code-cell}
 :tags: [remove-cell]
 import os
 
 os.chdir("..")
 ```
-
-(getting-started)=
-# Getting Started
 
 :::{admonition} Learning Objectives
 :class: note
@@ -189,7 +189,7 @@ makes the process easier.
 
 The first time you open JupyterLab, you'll see a window that looks like this:
 
-```{figure} ../img/jupyterlab_startup.png
+```{figure} /images/jupyterlab_startup.png
 ---
 name: fig-jl-startup
 alt: A window with two sections. The section on the left lists files in a
@@ -208,7 +208,7 @@ Start by opening up a Python **console**. In JupyterLab, look for the "Python
 multiple Python 3 buttons, click on the one that mentions "IPython" or
 "ipykernel":
 
-```{figure} ../img/jupyterlab_console_button.png
+```{figure} /images/jupyterlab_console_button.png
 ---
 name: fig-jl-startup-console-button
 alt: A window with two sections. The section on the left lists files in a
@@ -223,7 +223,7 @@ The console is a interactive, text-based interface to Python. If you enter a
 Python expression in the console, Python will compute and display the result.
 After you open the console, your window should look like this:
 
-```{figure} ../img/jupyterlab_console.png
+```{figure} /images/jupyterlab_console.png
 ---
 name: fig-jl-console
 alt: A window with two sections. The section on the left lists files in a
@@ -240,7 +240,7 @@ compute the sum $2 + 2$ by typing the code `2 + 2` in the prompt and then
 pressing `Shift`-`Enter`. Your code and the result from Python should look like
 this:
 
-```{figure} ../img/jupyterlab_console_sum.png
+```{figure} /images/jupyterlab_console_sum.png
 ---
 name: fig-jl-console-sum
 alt: A window with two sections. The section on the left lists files in a
@@ -257,7 +257,7 @@ numbers will restart from 1 each time you open a new Python console.
 
 Now try typing the code `3 - 1` in the prompt and pressing `Shift`-`Enter`:
 
-```{figure} ../img/jupyterlab_console_diff.png
+```{figure} /images/jupyterlab_console_diff.png
 ---
 name: fig-jl-console-diff
 alt: A window with two sections. The section on the left lists files in a
@@ -620,13 +620,11 @@ line:
 Python will ignore comments when you run your code.
 
 
-<!--
-:::{tip}
-For formal documentation, Python uses [docstrings][].
-
-[docstrings]: https://peps.python.org/pep-0257/
-:::
--->
+% :::{tip}
+% For formal documentation, Python uses [docstrings][].
+% 
+% [docstrings]: https://peps.python.org/pep-0257/
+% :::
 
 
 (getting-help)=
@@ -848,7 +846,7 @@ contain Python code, you should choose a Python kernel.
 
 After you select the kernel, you'll see a pane like this:
 
-```{image} ../img/jupyterlab_notebook.png
+```{image} /images/jupyterlab_notebook.png
 :alt: A Jupyter notebook open in JupyterLab.
 ```
 
@@ -860,14 +858,14 @@ New cells are code cells by default. You can run a code cell by clicking on the
 cell and pressing `Shift`-`Enter`. The notebook will display the result and
 create a new empty code cell below the result:
 
-```{image} ../img/jupyterlab_notebook_prod.png
+```{image} /images/jupyterlab_notebook_prod.png
 :alt: A Jupyter notebook open in JupyterLab, showing an evaluated code cell.
 ```
 
 You can convert a code cell to a text cell by clicking on the cell and
 selecting the "Markdown" option from the cell type dropdown menu:
 
-```{image} ../img/jupyterlab_notebook_cell_menu.png
+```{image} /images/jupyterlab_notebook_cell_menu.png
 :alt:
 ```
 
@@ -895,7 +893,7 @@ computing, might look like this:
 [ada]: https://en.wikipedia.org/wiki/Ada_Lovelace
 [chuck]: https://en.wikipedia.org/wiki/Charles_Babbage
 
-```{image} ../img/filesystem.png
+```{image} /images/filesystem.png
 :alt: An example of a file system.
 :width: 50%
 ```
@@ -1228,7 +1226,7 @@ Wildlife (CDFW) monitors least tern nesting sites across the state to estimate
 breeding pairs, fledglings, and predator activity in each annual breeding
 season.
 
-```{figure} ../img/ca_least_tern_usfws_pacificsw.jpg
+```{figure} /images/ca_least_tern_usfws_pacificsw.jpg
 ---
 height: 25em
 alt: "A gray bird with a white belly, black head, and orange beak sitting on a
@@ -1484,15 +1482,13 @@ column:
 terns["total_nests"].min()
 ```
 
-<!--
-Functions from other packages will usually work with Polars, but might be less
-efficient. Here's how to find smallest value in the column with the `np.min`
-function from NumPy:
-
-```{code-cell}
-np.min(terns["total_nests"])
-```
--->
+% Functions from other packages will usually work with Polars, but might be less
+% efficient. Here's how to find smallest value in the column with the `np.min`
+% function from NumPy:
+% 
+% ```{code-cell}
+% np.min(terns["total_nests"])
+% ```
 
 For columns of categories, statistics like means and minimums aren't defined.
 Instead, it's often informative to count the number of observations of each

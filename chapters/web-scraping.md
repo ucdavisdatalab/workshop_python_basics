@@ -1,4 +1,6 @@
 ---
+numbering:
+  title: false
 jupytext:
   formats: md:myst
   text_representation:
@@ -10,15 +12,14 @@ kernelspec:
   name: python3
 ---
 
+# Web Scraping
+
 ```{code-cell}
 :tags: [remove-cell]
 import os
 
 os.chdir("..")
 ```
-
-
-# Appendix: Web Scraping
 
 :::{admonition} Learning Objectives
 * Create and access elements of tuples

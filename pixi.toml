@@ -14,14 +14,18 @@ version = "2024.fall.0"  # <year>.<quarter>.<revision #>
 dev = ["dev"]
 
 [tasks]
-build = { cmd = "jupyter-book build .", description = "Build the reader." }
+build = {
+  cmd = "jupyter-book build --html",
+  description = "Build the reader.",
+  env = { BASE_URL = "/workshop_python_basics" },
+}
 publish = { cmd = "ghp-import --no-jekyll --no-history --push _build/html", description = "Publish the reader to the `gh-pages` branch on GitHub." }
 clean = { cmd = "rm -rf _build/", description = "Remove the build directory." }
 rebuild = { depends-on = ["clean", "build"], description = "Remove the build directory and build the reader." }
 
 [dependencies]
 python = ">=3.15.3,<3.16"
-jupyter-book = ">=1.0.3,<2"
+jupyter-book = ">=2.2.0,<3"
 matplotlib = ">=3.11.2,<4"
 pandas = ">=3.1.2,<4"
 plotnine = ">=0.15.9,<0.16"

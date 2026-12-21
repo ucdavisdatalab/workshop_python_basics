@@ -10,6 +10,8 @@ kernelspec:
   name: python3
 ---
 
+# Organizing Code
+
 ```{code-cell}
 :tags: [remove-cell]
 import os
@@ -20,9 +22,6 @@ import polars as pl
 
 terns = pl.read_csv("data/2000-2023_ca_least_tern.csv")
 ```
-
-
-# Organizing Code
 
 :::{admonition} Learning Objectives
 :class: note
@@ -54,7 +53,7 @@ It's useful to think of functions as factories, meaning arguments go in and a
 return value comes out. Here's a visual representation of the idea for a
 function `f`:
 
-```{image} ../img/functions.png
+```{image} /images/functions.png
 :alt: A diagram which shows arguments go into a function and a return value comes out.
 ```
 
@@ -333,13 +332,11 @@ for column in terns.columns:
 Within the indented part of a for-loop, you can compute values, check
 conditions, etc.
 
-<!--
-```{code-cell}
-for nests in terns["total_nests"]:
-    if nests > 100:
-        print(nests)
-```
--->
+% ```{code-cell}
+% for nests in terns["total_nests"]:
+%     if nests > 100:
+%         print(nests)
+% ```
 
 Oftentimes you want to save the result of the code you perform within a
 for-loop. The easiest way to do this is by creating an empty list and using
@@ -367,9 +364,7 @@ iteration strategies in this order:
     * Try a comprehension if iterations are independent.
 3. Loops
     * Try a for-loop if some iterations depend on others.
-    <!--
-    * Try a while-loop if the number of iterations is unknown.
-    -->
+    % * Try a while-loop if the number of iterations is unknown.
 4. Recursion (which isn't covered here)
     * Convenient for naturally recursive tasks (like Fibonacci), but often
       there are faster solutions.
@@ -803,20 +798,18 @@ is_leap(400)
 is_leap(1997)
 ```
 
-<!--
-```python
-# If year is divisible by 4 and not 100 -> leap
-# If year is divisible by 400 -> leap
-year = 2004
-
-def is_leap(year):
-    if year % 4 == 0 and year % 100 != 0:
-        return True
-    elif year % 400 == 0:
-        return True
-    else:
-        return False
-
-is_leap(2200)
-```
--->
+% ```python
+% # If year is divisible by 4 and not 100 -> leap
+% # If year is divisible by 400 -> leap
+% year = 2004
+% 
+% def is_leap(year):
+%     if year % 4 == 0 and year % 100 != 0:
+%         return True
+%     elif year % 400 == 0:
+%         return True
+%     else:
+%         return False
+% 
+% is_leap(2200)
+% ```

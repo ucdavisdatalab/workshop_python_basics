@@ -10,6 +10,8 @@ kernelspec:
   name: python3
 ---
 
+# Exploring Data
+
 ```{code-cell}
 :tags: [remove_cell]
 import os
@@ -20,8 +22,6 @@ import polars as pl
 
 terns = pl.read_csv("data/2000-2023_ca_least_tern.csv")
 ```
-
-# Exploring Data
 
 :::{admonition} Learning Objectives
 :class: note
@@ -45,7 +45,7 @@ statistics.
 (data-visualization-in-python)=
 ## Visualization Packages
 
-:::{figure} ../img/visualization_landscape.png
+:::{figure} /images/visualization_landscape.png
 :alt: A network of Python visualization packages.
 
 Image from [Jake VanderPlas][jake]. See [here][viz] for a version with links
