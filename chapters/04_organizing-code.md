@@ -10,6 +10,8 @@ kernelspec:
   name: python3
 ---
 
+# Organizing Code
+
 ```{code-cell}
 :tags: [remove-cell]
 import os
@@ -20,9 +22,6 @@ import polars as pl
 
 terns = pl.read_csv("data/2000-2023_ca_least_tern.csv")
 ```
-
-
-# Organizing Code
 
 :::{admonition} Learning Objectives
 :class: note

@@ -10,6 +10,8 @@ kernelspec:
   name: python3
 ---
 
+# Data Types & Structures
+
 ```{code-cell}
 :tags: [remove-cell]
 import os
@@ -20,8 +22,6 @@ import polars as pl
 
 terns = pl.read_csv("data/2000-2023_ca_least_tern.csv")
 ```
-
-# Data Types & Structures
 
 :::{admonition} Learning Objectives
 :class: note

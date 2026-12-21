@@ -10,15 +10,15 @@ kernelspec:
   name: python3
 ---
 
+(getting-started)=
+# Getting Started
+
 ```{code-cell}
 :tags: [remove-cell]
 import os
 
 os.chdir("..")
 ```
-
-(getting-started)=
-# Getting Started
 
 :::{admonition} Learning Objectives
 :class: note

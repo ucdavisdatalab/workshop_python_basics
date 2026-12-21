@@ -10,15 +10,14 @@ kernelspec:
   name: python3
 ---
 
+# Appendix: Web Scraping
+
 ```{code-cell}
 :tags: [remove-cell]
 import os
 
 os.chdir("..")
 ```
-
-
-# Appendix: Web Scraping
 
 :::{admonition} Learning Objectives
 * Create and access elements of tuples
