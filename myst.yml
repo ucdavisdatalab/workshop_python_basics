@@ -1,0 +1,32 @@
+version: 1
+project:
+  title: Python Basics
+  authors:
+    - name: Arthur Koehl
+    - name: Tyler Shoemaker
+    - name: Nick Ulle
+  copyright: '2022'
+  exclude:
+    - _build
+    - .pixi
+    - sandboxes
+  github: ucdavisdatalab/workshop_python_basics
+  toc:
+    - file: chapters/index.md
+    - title: Python Basics
+      children:
+        - file: chapters/01_python-basics.md
+        - file: chapters/02_data-structures.md
+        - file: chapters/03_exploring-data.md
+        - file: chapters/04_organizing-code.md
+        - file: chapters/05_appendix.md
+    - title: Back Matter
+      children:
+        - file: chapters/assessment.md
+        - file: chapters/references.md
+        - file: chapters/acknowledgements.md
+site:
+  options:
+    logo: img/datalab-logo-full-color-rgb-1.png
+    folders: true
+  template: book-theme
