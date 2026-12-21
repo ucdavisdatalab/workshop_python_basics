@@ -13,7 +13,7 @@ kernelspec:
 # Exploring Data
 
 ```{code-cell}
-:tags: [remove_cell]
+:tags: [remove-cell]
 import os
 
 os.chdir("..")
