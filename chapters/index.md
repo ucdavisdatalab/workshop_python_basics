@@ -1,6 +1,8 @@
 ---
 numbering:
   title: false
+site:
+  hide_authors: false
 ---
 
 # Overview
