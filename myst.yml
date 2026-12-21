@@ -21,7 +21,8 @@ project:
         - file: chapters/getting-started/working-with-files.md
     - title: "Exploring Data"
       children:
-        - file: chapters/03_exploring-data.md
+        - file: chapters/exploring-data/visualization.md
+        - file: chapters/exploring-data/aggregation-grouping.md
     - title: "Data Types & Structures"
       children:
         - file: chapters/02_data-structures.md
