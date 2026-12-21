@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>http://pre.render</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/python-basics</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/data-structures</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/exploring-data</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/organizing-code</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/web-scraping</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/assessment</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/references</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/chapters/acknowledgements</loc>
+  </url>
+</urlset>
