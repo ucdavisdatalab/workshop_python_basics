@@ -1,3 +1,8 @@
+---
+numbering:
+  title: false
+---
+
 # Overview
 
 This 4-part workshop series provides an introduction to using the Python

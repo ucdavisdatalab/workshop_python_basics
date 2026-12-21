@@ -1,4 +1,6 @@
 ---
+numbering:
+  title: false
 jupytext:
   formats: md:myst
   text_representation:
@@ -10,7 +12,7 @@ kernelspec:
   name: python3
 ---
 
-# Appendix: Web Scraping
+# Web Scraping
 
 ```{code-cell}
 :tags: [remove-cell]

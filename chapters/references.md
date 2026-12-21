@@ -1,17 +1,9 @@
 ---
-jupytext:
-  formats: md:myst
-  text_representation:
-    extension: .md
-    format_name: myst
-kernelspec:
-  display_name: Python 3
-  language: python
-  name: python3
+numbering:
+  title: false
 ---
 
-References
-==========
+# References
 
 This reader provides an introduction to the basics of Python, but there's lots
 more to learn. Fortunately, many Python and data science learning resources are

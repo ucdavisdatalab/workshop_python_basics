@@ -15,15 +15,15 @@ project:
   github: ucdavisdatalab/workshop_python_basics
   toc:
     - file: chapters/index.md
-    - title: Python Basics
+    - title: "Python Basics"
       children:
         - file: chapters/01_python-basics.md
         - file: chapters/02_data-structures.md
         - file: chapters/03_exploring-data.md
         - file: chapters/04_organizing-code.md
-        - file: chapters/05_appendix.md
-    - title: Back Matter
+    - title: "Appendices"
       children:
+        - file: chapters/web-scraping.md
         - file: chapters/assessment.md
         - file: chapters/references.md
         - file: chapters/acknowledgements.md
