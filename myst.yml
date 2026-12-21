@@ -29,7 +29,8 @@ project:
         - file: chapters/data-types-structures/data-types-structures.md
     - title: "Organizing Code"
       children:
-        - file: chapters/04_organizing-code.md
+        - file: chapters/organizing-code/writing-functions.md
+        - file: chapters/organizing-code/control-flow.md
     - title: "Appendices"
       children:
         - file: chapters/appendices/web-scraping.md
