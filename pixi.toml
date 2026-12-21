@@ -15,7 +15,7 @@ dev = ["dev"]
 
 [tasks]
 build = {
-  cmd = "jupyter-book build --html",
+  cmd = "jupyter-book build --execute --html",
   description = "Build the reader.",
   env = { BASE_URL = "/workshop_python_basics" },
 }
