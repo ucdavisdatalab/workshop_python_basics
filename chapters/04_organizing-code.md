@@ -53,7 +53,7 @@ It's useful to think of functions as factories, meaning arguments go in and a
 return value comes out. Here's a visual representation of the idea for a
 function `f`:
 
-```{image} ../img/functions.png
+```{image} /images/functions.png
 :alt: A diagram which shows arguments go into a function and a return value comes out.
 ```
 

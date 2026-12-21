@@ -1,7 +1,7 @@
 # Project-specific
 _build/*
 assessment/*
-img/raw/*
+images/raw/*
 sandboxes/*
 
 # DataLab project directory structure

@@ -35,7 +35,7 @@ project:
 
 site:
   options:
-    logo: "img/datalab-logo-full-color-rgb-1.png"
+    logo: "images/datalab-logo-full-color-rgb-1.png"
     logo_alt: "UC Davis DataLab"
     logo_url: "https://datalab.ucdavis.edu/"
     logo_text: "Python Basics"

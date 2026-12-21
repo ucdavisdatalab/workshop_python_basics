@@ -45,7 +45,7 @@ statistics.
 (data-visualization-in-python)=
 ## Visualization Packages
 
-:::{figure} ../img/visualization_landscape.png
+:::{figure} /images/visualization_landscape.png
 :alt: A network of Python visualization packages.
 
 Image from [Jake VanderPlas][jake]. See [here][viz] for a version with links
